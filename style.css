@@ -1,0 +1,73 @@
+/* Page base */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.login-box {
+  width: 360px;
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.login-box h2 {
+  margin: 0 0 14px;
+  color: #222;
+  text-align: center;
+}
+
+.textbox { margin: 14px 0; }
+.textbox label {
+  display: block;
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 6px;
+}
+.textbox input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #cfd8dc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+.textbox input:focus { border-color: #4facfe; }
+
+.btn {
+  width: 100%;
+  padding: 11px;
+  background: #4facfe;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform .02s ease, opacity .2s ease;
+}
+.btn:hover { opacity: .95; }
+.btn:active { transform: translateY(1px); }
+
+.extra {
+  margin-top: 14px;
+  font-size: 14px;
+  text-align: center;
+}
+.extra a {
+  color: #4facfe;
+  text-decoration: none;
+}
+.extra a:hover { text-decoration: underline; }
+
+.note { margin-top: 10px; font-size: 14px; text-align: center; color: #2e7d32; }
+.error { margin-top: 10px; font-size: 14px; text-align: center; color: #c62828; }
